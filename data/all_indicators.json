@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:22:18.982Z",
+  "updated": "2026-12-05T17:00:28.951Z",
   "indicators": [
     {
       "id": "GOLD_FUTURES",
@@ -97,11 +97,6 @@
       "status": "success"
     },
     {
-      "id": "PCEPI",
-      "name_zh": "PCE物价指数",
-      "status": "success"
-    },
-    {
       "id": "IPMAN",
       "name_zh": "工业生产指数",
       "status": "success"
@@ -145,6 +140,11 @@
       "id": "WALCL",
       "name_zh": "美联储总资产",
       "status": "success"
+    },
+    {
+      "id": "PCEPI",
+      "name_zh": "PCE物价指数",
+      "status": "failed"
     }
   ]
 }
