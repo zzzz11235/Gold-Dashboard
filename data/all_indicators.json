@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:54:01.282Z",
+  "updated": "2026-12-16T01:00:07.934Z",
   "indicators": [
     {
       "id": "GOLD_FUTURES",
@@ -137,14 +137,14 @@
       "status": "success"
     },
     {
-      "id": "DEXCHUS",
-      "name_zh": "美元兑人民币",
-      "status": "success"
-    },
-    {
       "id": "WALCL",
       "name_zh": "美联储总资产",
       "status": "success"
+    },
+    {
+      "id": "DEXCHUS",
+      "name_zh": "美元兑人民币",
+      "status": "failed"
     }
   ]
 }
