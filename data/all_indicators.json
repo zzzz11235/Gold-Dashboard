@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:13:31.257Z",
+  "updated": "2027-01-01T08:00:42.093Z",
   "indicators": [
     {
       "id": "GOLD_FUTURES",
@@ -77,11 +77,6 @@
       "status": "success"
     },
     {
-      "id": "DFII10",
-      "name_zh": "10年TIPS实际收益率",
-      "status": "success"
-    },
-    {
       "id": "DFII5",
       "name_zh": "5年TIPS实际收益率",
       "status": "success"
@@ -145,6 +140,11 @@
       "id": "WALCL",
       "name_zh": "美联储总资产",
       "status": "success"
+    },
+    {
+      "id": "DFII10",
+      "name_zh": "10年TIPS实际收益率",
+      "status": "failed"
     }
   ]
 }
